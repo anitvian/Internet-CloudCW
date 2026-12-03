@@ -1,0 +1,6 @@
+{
+  "name": "Distributed Multi-Agent Storytelling Cloud",
+  "description": "Private cloud simulation and distributed multi-agent storytelling platform powered by an external TinyLlama HTTP/Ollama endpoint with Kubernetes scaling, Redis state & leases, MongoDB sharded storage, CAP theorem controls, and Cloud Storage backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
